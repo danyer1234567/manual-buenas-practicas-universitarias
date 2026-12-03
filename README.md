@@ -8,7 +8,7 @@ Promover buenas prácticas de organización, comunicación, gestión del tiempo,
 
 ## Integrantes
 - **Integrante 1:** Diego Aguilar.
-- **Integrante 2:** [Escribir nombre completo del compañero/a].
+- **Integrante 2:** Jose Manuel Montilla Gil.
 
 > Antes de entregar, sustituyan el nombre pendiente y comprueben que ambos integrantes aparecen en los commits, revisiones y Pull Requests que realmente hayan realizado.
 

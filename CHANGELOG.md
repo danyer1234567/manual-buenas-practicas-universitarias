@@ -5,14 +5,14 @@ Todos los cambios relevantes del proyecto se registran en este archivo.
 El formato sigue una estructura inspirada en Keep a Changelog y utiliza versionado semántico cuando corresponde.
 
 ## [Sin publicar]
-- Pendiente: completar los datos del segundo integrante.
-- Pendiente: registrar la revisión final de ambos integrantes.
-- Pendiente: generar y publicar la etiqueta de versión en GitHub después de integrar los cambios.
+- Pendiente en GitHub: registrar la revisión final de ambos integrantes (Diego Aguilar y José Manuel Montilla Gil) en las solicitudes de extracción.
+- Pendiente en GitHub: generar y publicar la etiqueta de versión `v1.0.0` después de integrar los cambios aprobados.
 
 ## [1.0.0] - 2026-12-03
 ### Agregado
 - Estructura inicial del repositorio.
 - README con objetivo, organización y flujo de contribución.
+- Registro de integrantes actualizado (Diego Aguilar y José Manuel Montilla Gil).
 - Manual de buenas prácticas universitarias en Markdown.
 - Bibliografía con fuentes institucionales.
 - Plantillas de Issues y Pull Requests.
